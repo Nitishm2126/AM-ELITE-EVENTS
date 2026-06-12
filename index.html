@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM Elite Events | Premium Event Management</title>
+    <meta name="description"
+        content="AM Elite Events - Life's Biggest Moments, Perfectly Planned. Premium event management led by Proprietor Velu.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@300;400;600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="brand-logo">
+                <img src="logo.jpg" alt="AM Elite Events Logo" id="logoNavImg" title="Click to enlarge">
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" data-i18n="navHome">Home</a></li>
+                <li><a href="#about" data-i18n="navAbout">About Us</a></li>
+                <li><a href="#services" data-i18n="navServices">Services</a></li>
+                <li><a href="#gallery" data-i18n="navGallery">Gallery</a></li>
+                <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            </ul>
+            <div class="controls">
+                <button class="lang-btn" id="langToggle">தமிழ்</button>
+                <button class="icon-btn" id="themeToggle" title="Toggle Theme">🌙</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="particles-container" id="particles"></div>
+        <div class="hero-content container">
+            <div class="hero-badge">✦ Premium Event Management ✦</div>
+            <h1 data-i18n="heroTitle">
+                <em>Welcome to</em>
+                AM ELITE EVENTS
+            </h1>
+            <p data-i18n="heroSubtitle">Life's Biggest Moments, Perfectly Planned</p>
+            <div class="hero-buttons">
+                <a href="tel:+916383470919" class="btn btn-primary"><span data-i18n="btnCall">📞 Call Now</span></a>
+                <a href="https://wa.me/916383470919" target="_blank" class="btn btn-whatsapp"><span data-i18n="btnWa">💬
+                        WhatsApp</span></a>
+                <a href="#services" class="btn btn-outline"><span data-i18n="btnExplore">Explore Services</span></a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Our Story</div>
+                <h2 class="section-title" data-i18n="aboutTitle">About Us</h2>
+                <p class="section-subtitle" data-i18n="aboutSubtitle">Creating unforgettable memories through
+                    exceptional planning.</p>
+            </div>
+            <div class="about-grid animate-on-scroll">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop"
+                        alt="Luxury Wedding Event">
+                </div>
+                <div class="about-content">
+                    <h3 data-i18n="aboutHeading">Crafting Your Dream Events Into Reality</h3>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500"><span>0</span>+</div>
+                            <div class="stat-label">Premium Events</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100"><span>0</span>%</div>
+                            <div class="stat-label">Satisfaction</div>
+                        </div>
+                    </div>
+                    <p data-i18n="aboutDesc1">AM Elite Events is a premium professional event management company
+                        dedicated to delivering flawless, high-end experiences. From intimate gatherings to grand
+                        celebrations, we handle every intricate detail so you can enjoy your special day stress-free.
+                    </p>
+                    <p data-i18n="aboutDesc2">We specialize in a comprehensive range of services ensuring a cohesive and
+                        luxurious aesthetic for weddings, corporate events, and personal milestones.</p>
+                    <div class="proprietor-card">
+                        <div class="prop-avatar">👤</div>
+                        <div>
+                            <h4 data-i18n="proprietorTitle">Managing Director</h4>
+                            <p>Mr.P.VELUSAMY
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="elite-events">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">What We Offer</div>
+                <h2 class="section-title" data-i18n="servicesTitle">Our Elite Services</h2>
+                <p class="section-subtitle" data-i18n="servicesSubtitle">Creating unforgettable moments for every
+                    special occasion.</p>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card animate-on-scroll delay-1">
+                    <div class="event-icon">💍</div>
+                    <h3 data-i18n="srvWedding">A-Z Wedding Events</h3>
+                    <p data-i18n="srvWeddingDesc">Complete end-to-end luxury wedding planning, coordination, and
+                        execution.</p>
+                </div>
+                <div class="event-card animate-on-scroll delay-2">
+                    <div class="event-icon">🎂</div>
+                    <h3 data-i18n="srvBirthday">Birthday Party</h3>
+                    <p data-i18n="srvBirthdayDesc">Themed and extravagant birthday parties for all ages.</p>
+                </div>
+                <div class="event-card animate-on-scroll delay-3">
+                    <div class="event-icon">🌸</div>
+                    <h3 data-i18n="srvPuberty">Puberty Function</h3>
+                    <p data-i18n="srvPubertyDesc">Traditional and grand coming-of-age ceremonies.</p>
+                </div>
+            </div>
+
+            <div class="extra-events" id="extraEvents">
+                <div class="event-card">
+                    <div class="event-icon">👶</div>
+                    <h3 data-i18n="srvBabyShower">Baby Shower</h3>
+                    <p data-i18n="srvBabyShowerDesc">Warm, joyful baby shower celebrations crafted with love and care.
+                    </p>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">🏡</div>
+                    <h3 data-i18n="srvHouseWarming">House Warming Ceremony</h3>
+                    <p data-i18n="srvHouseWarmingDesc">Bless your new home with traditional and elegant griha pravesh
+                        ceremonies.</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">💞</div>
+                    <h3 data-i18n="srvMarriage60">60's &amp; 80's Marriage Celebration</h3>
+                    <p data-i18n="srvMarriage60Desc">Honour golden milestones with grand anniversary celebrations in
+                        style.</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-icon">🏢</div>
+                    <h3 data-i18n="srvCorporate">Corporate Events</h3>
+                    <p data-i18n="srvCorporateDesc">Professional corporate gatherings, launches, and team events
+                        executed flawlessly.</p>
+                </div>
+            </div>
+
+            <div class="view-more-wrap animate-on-scroll">
+                <button id="viewMoreBtn" data-i18n="btnViewMore">
+                    <span class="btn-label">View More Events</span>
+                    <span class="btn-arrow">▼</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="premium-services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">Complete Solutions</div>
+                <h2 class="section-title" data-i18n="supportTitle">Our Premium Services</h2>
+                <p class="section-subtitle" data-i18n="supportSubtitle">Complete event solutions under one roof.</p>
+            </div>
+            <div class="support-grid">
+                <div class="support-card animate-on-scroll delay-1">
+                    <div class="support-icon-wrap">🍽️</div>
+                    <h3 data-i18n="supCatering">Catering</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-2">
+                    <div class="support-icon-wrap">📸</div>
+                    <h3 data-i18n="supPhoto">Photography</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-3">
+                    <div class="support-icon-wrap">🎪</div>
+                    <h3 data-i18n="supDeco">Luxury Decoration</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-1">
+                    <div class="support-icon-wrap">🎵</div>
+                    <h3 data-i18n="supNaadha">Naadhaswaram</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-2">
+                    <div class="support-icon-wrap">🕉️</div>
+                    <h3 data-i18n="supIyer">Iyer</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-3">
+                    <div class="support-icon-wrap">💐</div>
+                    <h3 data-i18n="supGarlands">Flowers Garlands</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-1">
+                    <div class="support-icon-wrap">🎧</div>
+                    <h3 data-i18n="supDJ">DJ</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-2">
+                    <div class="support-icon-wrap">🥁</div>
+                    <h3 data-i18n="supChandamelam">Chandamelam</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-3">
+                    <div class="support-icon-wrap">🚘</div>
+                    <h3 data-i18n="supChariot">Couple Chariot</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-1">
+                    <div class="support-icon-wrap">💄</div>
+                    <h3 data-i18n="supBeautician">Beautician</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+                <div class="support-card animate-on-scroll delay-2">
+                    <div class="support-icon-wrap">🎁</div>
+                    <h3 data-i18n="supReturnGifts">Return Gifts</h3>
+                    <div class="support-gold-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">Our Portfolio</div>
+                <h2 class="section-title" data-i18n="galleryTitle">Our Masterpieces</h2>
+                <p class="section-subtitle" data-i18n="gallerySubtitle">Glimpses of the magical moments we've created.
+                </p>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all" data-i18n="fltAll">All</button>
+                <button class="filter-btn" data-filter="wedding" data-i18n="fltWedding">Weddings</button>
+                <button class="filter-btn" data-filter="deco" data-i18n="fltDeco">Decorations</button>
+                <button class="filter-btn" data-filter="catering" data-i18n="fltCatering">Catering</button>
+            </div>
+
+            <div class="gallery-grid animate-on-scroll">
+                <div class="gallery-item wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop"
+                        alt="Wedding">
+                    <div class="gallery-overlay"><span data-i18n="galWedding">Royal Wedding</span></div>
+                </div>
+                <div class="gallery-item deco">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=2069&auto=format&fit=crop"
+                        alt="Decoration">
+                    <div class="gallery-overlay"><span data-i18n="galDeco">Floral Mandap</span></div>
+                </div>
+                <div class="gallery-item catering">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=2070&auto=format&fit=crop"
+                        alt="Catering">
+                    <div class="gallery-overlay"><span data-i18n="galCatering">Grand Feast</span></div>
+                </div>
+                <div class="gallery-item wedding">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=2070&auto=format&fit=crop"
+                        alt="Couple">
+                    <div class="gallery-overlay"><span data-i18n="galPhoto">Candid Moments</span></div>
+                </div>
+                <div class="gallery-item deco">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=2070&auto=format&fit=crop"
+                        alt="Lighting">
+                    <div class="gallery-overlay"><span data-i18n="galLighting">Premium Lighting</span></div>
+                </div>
+                <div class="gallery-item catering">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=2070&auto=format&fit=crop"
+                        alt="Desserts">
+                    <div class="gallery-overlay"><span data-i18n="galDessert">Luxury Desserts</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img src="" alt="Expanded Image" id="lightboxImg">
+    </div>
+
+    <div id="logo-lightbox">
+        <span class="lb-close" id="lbClose" title="Close">&times;</span>
+        <div class="lb-img-wrap" id="lbImgWrap">
+            <img src="logo.jpg" alt="AM Elite Events Logo" id="lbLogoImg">
+        </div>
+        <div class="lb-zoom-controls">
+            <button id="lbZoomOut" title="Zoom Out">−</button>
+            <button id="lbZoomReset" title="Reset">↺</button>
+            <button id="lbZoomIn" title="Zoom In">+</button>
+        </div>
+        <div class="lb-hint">Scroll to zoom &nbsp;•&nbsp; Drag to pan &nbsp;•&nbsp; ESC to close</div>
+    </div>
+
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title" data-i18n="whyTitle">Why Choose Us?</h2>
+            <p class="section-subtitle" data-i18n="whySubtitle">The AM Elite advantage for your perfect day.</p>
+            <div class="features-grid animate-on-scroll">
+                <div class="feature-item">
+                    <div class="feature-number">500+</div>
+                    <div class="feature-icon">💎</div>
+                    <h4 data-i18n="whyQuality">Premium Events</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">50+</div>
+                    <div class="feature-icon">🤝</div>
+                    <h4 data-i18n="whyTeam">Expert Team</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">∞</div>
+                    <div class="feature-icon">💰</div>
+                    <h4 data-i18n="whyAffordable">Affordable Packages</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">100%</div>
+                    <div class="feature-icon">😊</div>
+                    <h4 data-i18n="whySat">Satisfaction</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-tag">Let's Talk</div>
+                <h2 class="section-title" data-i18n="contactTitle">Get In Touch</h2>
+                <p class="section-subtitle" data-i18n="contactSubtitle">Let's start planning your grand event today.</p>
+            </div>
+            <div class="contact-wrapper animate-on-scroll">
+                <div class="contact-info">
+                    <h3 data-i18n="contactInfoTitle">Contact Information</h3>
+                    <div class="info-item">
+                        <div class="info-icon">👤</div>
+                        <div>
+                            <h4 data-i18n="proprietorTitle">Managing Director
+                            </h4>
+                            <p>Mr.P.VELUSAMY</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h4 data-i18n="contactPhone">Phone</h4>
+                            <p>+91 6383470919</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div>
+                            <h4 data-i18n="contactEmail">Email</h4>
+                            <p>velusamy0939@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Trichy, Tamil Nadu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form
+                        onsubmit="event.preventDefault(); alert('Message sent successfully! We will contact you soon.');">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required
+                                data-i18n-placeholder="formName">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Phone Number" required
+                                data-i18n-placeholder="formPhone">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="" disabled selected data-i18n="formEvent">Select Event Type</option>
+                                <option value="wedding">A-Z Wedding</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="puberty">Puberty Function</option>
+                                <option value="baby">Baby Shower</option>
+                                <option value="housewarming">House Warming</option>
+                                <option value="marriage60">60s & 80s Marriage</option>
+                                <option value="corporate">Corporate Events</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message / Requirements" required
+                                data-i18n-placeholder="formMsg"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;"
+                            data-i18n="formSubmit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo" style="display:flex; align-items:center; gap:12px;"><img src="logo.jpg"
+                            alt="AM Elite Events Logo" style="height:50px; width:auto; border-radius:8px;"> AM Elite
+                        Events</span>
+                    <p>Life's biggest moments, perfectly planned. Serving Tamil Nadu with elegance and dedication.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/916383470919" target="_blank" title="WhatsApp">📱</a>
+                        <a href="tel:+916383470919" title="Call">📞</a>
+                        <a href="mailto:velusamy0939@gmail.com" title="Email">📧</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <a href="#services">A-Z Weddings</a>
+                    <a href="#services">Birthday Events</a>
+                    <a href="#services">Puberty Functions</a>
+                    <a href="#services">Corporate Events</a>
+                    <a href="#services">Photography</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AM Elite Events. All Rights Reserved.</p>
+                <p class="made-with"><span data-i18n="footerDesign">Designed for Excellence</span> <span>✦</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/916383470919" target="_blank" class="float-wa" title="WhatsApp Us">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path
+                d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c-.003 1.396.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+        </svg>
+    </a>
+    <div class="scroll-top" id="scrollTop" title="Go to Top">↑</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
